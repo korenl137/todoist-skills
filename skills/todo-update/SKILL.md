@@ -130,8 +130,8 @@ add the note as a comment (or in the description if that is where the
 user keeps notes), then complete the task. For a parent, count the open
 children it would also complete and say so first. When a guide is set,
 complete only if every `## 완료 기준` condition is confirmed; otherwise name
-the unconfirmed condition and ask. Completing a non-recurring task with no open children is reversible, so no
-other confirmation is needed. If the progress is partial, only edit.
+the unconfirmed condition and ask. Completion is reversible by reopening, so no other
+confirmation is needed; for a recurring task, say that completing moves it to its next date. If the progress is partial, only edit.
 
 ## Read coverage and dates
 

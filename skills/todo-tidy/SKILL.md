@@ -46,7 +46,7 @@ Use the route explicitly requested; otherwise read backend from $TODOIST_SKILLS_
 Without a configured route, use the sole available route; if both exist, ask once for this request.
 Read current labels, project hierarchy/descriptions and applicable user settings.
 If settings name a guide, resolve a relative path from the settings directory and read its relevant conventions, but current user decisions override historical policy.
-Todoist owns task tracking. Never synchronize tasks to external note tools or add labels for them.
+Todoist owns task tracking. Obsidian is optional context; never synchronize tasks or add obsidian labels.
 Preserve an existing obsidian label unless its removal is explicitly requested.
 Use allowed label meanings and retired mappings when configured; otherwise use existing labels/projects.
 Do not create new taxonomy merely to obtain an exact fit.

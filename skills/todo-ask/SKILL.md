@@ -122,7 +122,7 @@ Follow the same route for every call below.
      reschedule operation so recurrence survives; a task with no date cannot
      be rescheduled, so set its first date with the date field (it has no
      recurrence to lose).
-   - Completion: only as answered, following the completion rules and each task's
+   - Completion: only as answered, following the parent-completion rule under Rules and each task's
      `## 완료 기준` block when the guide defines one.
    - Description edits are block-level: read the current text, change the
      named blocks, and send the whole text with unchanged blocks verbatim.

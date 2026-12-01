@@ -7,7 +7,7 @@ description: >
   Todoist", "make a task for this", "remind me to". Existing-task edits belong
   to todo-update.
 metadata:
-  version: "1.7"
+  version: "1.8"
 ---
 
 # todo-add
@@ -40,8 +40,7 @@ route is preferred. When `backend` is set, use that route without a question;
 if it is unavailable, say so and give its setup, then stop; do not switch
 routes silently. When `backend` is unset or holds any other value and only one
 route is available, use it without a question. When both are available, ask
-once, in the user's language: "Todoist 작업을 어떤 경로로 처리할까요? 1) Todoist MCP 커넥터 2)
-td CLI". Apply the answer to this request only and write nothing to any file.
+once, in the user's language (for example, "Which route should I use: 1) the Todoist MCP connector or 2) the td CLI?"). Apply the answer to this request only and write nothing to any file.
 Then add one line: to stop this question, put `backend = "mcp"` or `backend =
 "td"` in your settings file. If neither route is available, say how to connect
 each one and stop. To connect Todoist MCP, connect Todoist in your agent. To

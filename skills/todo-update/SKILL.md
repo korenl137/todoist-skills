@@ -9,7 +9,7 @@ description: >
   existing plan".
   Independent project freshness checks belong to todo-reconcile; organization belongs to todo-tidy.
 metadata:
-  version: "1.7"
+  version: "1.8"
 ---
 
 # todo-update
@@ -42,8 +42,7 @@ route is preferred. When `backend` is set, use that route without a question;
 if it is unavailable, say so and give its setup, then stop; do not switch
 routes silently. When `backend` is unset or holds any other value and only one
 route is available, use it without a question. When both are available, ask
-once, in the user's language: "Todoist 작업을 어떤 경로로 처리할까요? 1) Todoist MCP 커넥터 2)
-td CLI". Apply the answer to this request only and write nothing to any file.
+once, in the user's language (for example, "Which route should I use: 1) the Todoist MCP connector or 2) the td CLI?"). Apply the answer to this request only and write nothing to any file.
 Then add one line: to stop this question, put `backend = "mcp"` or `backend =
 "td"` in your settings file. If neither route is available, say how to connect
 each one and stop. To connect Todoist MCP, connect Todoist in your agent. To
@@ -131,8 +130,8 @@ add the note as a comment (or in the description if that is where the
 user keeps notes), then complete the task. For a parent, count the open
 children it would also complete and say so first. When a guide is set,
 complete only if every `## 완료 기준` condition is confirmed; otherwise name
-the unconfirmed condition and ask. Completion is reversible, so no other
-confirmation is needed. If the progress is partial, only edit.
+the unconfirmed condition and ask. Completing a non-recurring task with no open children is reversible, so no
+other confirmation is needed. If the progress is partial, only edit.
 
 ## Read coverage and dates
 

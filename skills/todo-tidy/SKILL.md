@@ -8,7 +8,7 @@ description: >
   Read-only hygiene audits belong to todo-doctor; a specified single-field edit belongs to todo-update.
   Project freshness comparison belongs to todo-reconcile; a full review with questions belongs to todo-ask.
 metadata:
-  version: "1.8"
+  version: "1.9"
 ---
 
 # Todo Tidy
@@ -32,7 +32,7 @@ Section-fit checks and placement-only requests preserve unrelated titles, descri
 
 | Need | Required | Recommended | Fallback |
 |---|---|---|---|
-| Tasks, projects, labels, sections and comments | One configured Todoist MCP or td route | Live connector schemas and paginated reads; todo-find when available | If the selected route is unavailable, report it and stop; never silently switch |
+| Tasks, projects, labels, sections and comments | One configured Todoist MCP or td route | Live connector schemas and paginated reads; a Todoist search capability when available | If the selected route is unavailable, report it and stop; never silently switch |
 | Supporting context | Accessible linked source | Scoped attachments, email thread, note or document reads | Retain the original item and ask about the unresolved fact |
 | Applying edits | Same Todoist route | Only changed fields, then read back | Report individual failures and preserve the successful edits |
 
@@ -46,7 +46,7 @@ Use the route explicitly requested; otherwise read backend from $TODOIST_SKILLS_
 Without a configured route, use the sole available route; if both exist, ask once for this request.
 Read current labels, project hierarchy/descriptions and applicable user settings.
 If settings name a guide, resolve a relative path from the settings directory and read its relevant conventions, but current user decisions override historical policy.
-Todoist owns task tracking. Obsidian is optional context; never synchronize tasks or add obsidian labels.
+Todoist owns task tracking. Never synchronize tasks to external note tools or add labels for them.
 Preserve an existing obsidian label unless its removal is explicitly requested.
 Use allowed label meanings and retired mappings when configured; otherwise use existing labels/projects.
 Do not create new taxonomy merely to obtain an exact fit.

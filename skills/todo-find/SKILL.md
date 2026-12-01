@@ -6,7 +6,7 @@ description: >
   include "what's on my list today", "show this week's tasks", "find tasks
   about X", "what did I finish". Hygiene audits belong to todo-doctor.
 metadata:
-  version: "1.8"
+  version: "1.9"
 ---
 
 # todo-find
@@ -37,8 +37,7 @@ use `backend` from settings: `mcp` (Todoist MCP) or `td` (the td CLI)
 set, use that route without a question; if it is unavailable, say so and give
 its setup, then stop; do not switch routes silently. When `backend` is unset
 or holds any other value and only one route is available, use it without a
-question. When both are available, ask once, in the user's language: "Todoist
-작업을 어떤 경로로 처리할까요? 1) Todoist MCP 커넥터 2) td CLI". Apply the answer to this
+question. When both are available, ask once, in the user's language (for example, "Which route should I use: 1) the Todoist MCP connector or 2) the td CLI?"). Apply the answer to this
 request only and write nothing to any file. Then add one line: to stop this
 question, put `backend = "mcp"` or `backend = "td"` in your settings file. If
 neither route is available, say how to connect each one and stop. To connect
@@ -100,7 +99,7 @@ the user asked for broader coverage. Parent labels are not stored child labels.
 
 For executable-work queries, inspect relevant dependencies and conditions.
 The absence of waiting/on-hold is not proof of readiness; report unverified
-conditions separately. Do not change any task while interpreting its state.
+conditions separately.
 Invalid settings are a reported gap, not permission to
 substitute an assumed taxonomy.
 

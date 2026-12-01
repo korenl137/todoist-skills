@@ -9,7 +9,7 @@ description: >
   to todo-update; template formatting and organization belong to todo-tidy;
   label and naming audits belong to todo-doctor.
 metadata:
-  version: "1.1"
+  version: "1.2"
 ---
 
 # Todo Reconcile
@@ -23,7 +23,7 @@ A check is read-only by default; it does not authorize completing tasks or rewri
 |---|---|---|---|
 | Task, description, comments and hierarchy | One Todoist route: Todoist MCP or td | Live tool schema or CLI help; paginated task/comment reads | If the selected route is unavailable, explain setup and stop; do not switch silently |
 | Current project evidence | Accessible task-relevant repository, tracker or document | Linked decisions, project instructions, merged changes, implementation and acceptance evidence | Compare what is accessible and report gaps; do not claim freshness without evidence |
-| Explicitly requested task updates | Same Todoist route with supported write operations | todo-update when available, using the evidence and concrete changed fields | Use the safe update procedure below; no sibling skill files are required |
+| Explicitly requested task updates | Same Todoist route with supported write operations | an update capability when available, using the evidence and concrete changed fields | Use the safe update procedure below; no sibling skill files are required |
 
 No new service, model endpoint or credential is required.
 If neither a capability nor its fallback works, report the blocked portion without claiming it was checked or applied.
@@ -86,7 +86,7 @@ A reconciliation-only request preserves formatting; a combined request can conti
 A request to check or preview ends with findings and proposals, with no task writes or review-stamp comments.
 When the user also requests reflection, show concrete changes and apply clear, evidence-supported edits without an extra blanket confirmation.
 Questions about ambiguous items do not block independent clear edits; silence does not settle conflicting intent.
-Use todo-update when available, or follow this standalone procedure:
+Use an update capability when available, or follow this standalone procedure:
 
 - Re-read current task fields before mutation and reconcile intervening edits.
 - Send only changed fields; preserve unrelated description content and labels, dates, deadlines, priority, recurrence, placement and hierarchy.

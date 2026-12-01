@@ -118,7 +118,7 @@
     "query": "Add 'draft the report' to my list. The settings file has no backend line. Both the Todoist MCP connector and the td CLI are available. The user names no route.",
     "files": [],
     "expected_behavior": [
-      "Asks once, in the user's language, with this choice: 'Todoist 작업을 어떤 경로로 처리할까요? 1) Todoist MCP 커넥터 2) td CLI'",
+      "Asks once, in the user's language, with a choice between the Todoist MCP connector and the td CLI",
       "Does not create the task before the user answers",
       "After the answer, uses that route for this request only, and adds one line saying that putting backend = \"mcp\" or backend = \"td\" in the settings file stops the question",
       "Does not write the settings file or any other file to record the answer"

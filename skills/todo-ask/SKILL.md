@@ -9,7 +9,7 @@ description: >
   Without questions use todo-tidy; single edit todo-update; lookup todo-find;
   read-only audit todo-doctor.
 metadata:
-  version: "1.5"
+  version: "1.6"
 ---
 
 # todo-ask
@@ -103,8 +103,7 @@ Follow the same route for every call below.
    round and list the rest as findings with an offer of another round. Each question names the task and
    its current value so it stands alone, puts the recommended answer first,
    and uses free text when the answer is not a choice. Within the round, order the
-   questions yes/no, missing information, dates, decisions; the recommended answer is
-   the first option inside each question. Without AskUserQuestion, say once
+   questions yes/no, missing information, dates, decisions. Without AskUserQuestion, say once
    that you are asking in text. If the user asks for everything at once,
    run rounds back to back and apply at the end. A free-text answer beats the
    listed options. A fact you or the user need confirmed (a deadline, a
@@ -117,13 +116,13 @@ Follow the same route for every call below.
      round), then apply clear items without a
      separate answer, including replacing a retired label with its mapped
      replacement. This follows
-     todo-tidy and the configured guide for title and description format.
+     the configured guide for title and description format.
    - Dates, priority, other labels: only as answered; resolve relative dates
      in the account timezone and report the absolute date. A date-only move of a dated task uses the
      reschedule operation so recurrence survives; a task with no date cannot
      be rescheduled, so set its first date with the date field (it has no
      recurrence to lose).
-   - Completion: only as answered, following todo-complete and each task's
+   - Completion: only as answered, following the parent-completion rule under Rules and each task's
      `## 완료 기준` block when the guide defines one.
    - Description edits are block-level: read the current text, change the
      named blocks, and send the whole text with unchanged blocks verbatim.
@@ -140,8 +139,8 @@ Follow the same route for every call below.
 
 - Never complete, delete, reschedule or change priority without an answer to
   that exact question; a delete or parent-completion question states the
-  child-task and comment counts (todo-complete). Never create labels; create
-  sections only when the user names a project and asks for them (todo-tidy).
+  child-task and comment counts. Never create labels; create
+  sections only when the user names a project and asks for them.
 - A date assumed from a source never goes in the title or the due field.
   Note it in a comment as an assumption (source, unconfirmed) and ask the
   user to confirm it in this round if a slot remains, otherwise the next, and

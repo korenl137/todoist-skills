@@ -10,7 +10,7 @@ description: >
   request is an audit; completing or deleting belongs to todo-complete.
   Organization belongs to todo-tidy; project freshness comparison belongs to todo-reconcile.
 metadata:
-  version: "1.11"
+  version: "1.12"
 ---
 
 # todo-doctor
@@ -38,13 +38,11 @@ finding requires a separate user request; diagnosis does not authorize writes.
 ## Todoist connection
 
 Use the route the user names in the request, for that request only. Otherwise
-use `backend` from settings: `mcp` (Todoist MCP) or `td` (the td CLI)
-(read-only login is enough). Neither route is preferred. When `backend` is
+use `backend` from settings: `mcp` (Todoist MCP) or `td` (the td CLI). Neither route is preferred. When `backend` is
 set, use that route without a question; if it is unavailable, say so and give
 its setup, then stop; do not switch routes silently. When `backend` is unset
 or holds any other value and only one route is available, use it without a
-question. When both are available, ask once, in the user's language: "Todoist
-작업을 어떤 경로로 처리할까요? 1) Todoist MCP 커넥터 2) td CLI". Apply the answer to this
+question. When both are available, ask once, in the user's language (for example, "Which route should I use: 1) the Todoist MCP connector or 2) the td CLI?"). Apply the answer to this
 request only and write nothing to any file. Then add one line: to stop this
 question, put `backend = "mcp"` or `backend = "td"` in your settings file. If
 neither route is available, say how to connect each one and stop. To connect
@@ -118,8 +116,8 @@ settings, audit only what needs no rules: checks 4, 7, and 8. Checks 1–3,
    passed, or the awaited work is already completed.
    Never infer completion, abandonment or readiness from inactivity; the
    user decides whether to keep, park or close. For a task tied to a
-   repository or document, suggest todo-reconcile to check whether the work
-   moved on elsewhere.
+   repository or document, suggest checking against that repository or document whether
+   the work moved on elsewhere.
 
 In multiple selection mode, no labels or several actions/topics/goals are
 valid. Check semantic contradictions, redundant classification and stale state
@@ -155,10 +153,9 @@ do not invent nitpicks.
 
 ## Follow-up changes
 
-Keep this audit read-only, including when a finding has an obvious fix.
-A subsequent request to fix findings is a new authorized edit/organization intent: use todo-update for specified changes or todo-tidy for scoped cleanup when available.
+A subsequent request to fix findings is a new authorized edit/organization intent: use a task-update capability for specified changes or a task-tidying capability for scoped cleanup when available.
 Do not require another blanket approval merely because the request follows an audit; ask about materially ambiguous intent or consequential changes.
-If those skills are unavailable, the follow-up can still be handled with the same Todoist route: show concrete changed fields, read current tasks, preserve unrelated content/labels/dates/recurrence/hierarchy, apply only clear authorized edits, and read back results.
+If those are unavailable, the follow-up can still be handled with the same Todoist route: show concrete changed fields, read current tasks, preserve unrelated content/labels/dates/recurrence/hierarchy, apply only clear authorized edits, and read back results.
 Use known retired-label mappings; unexplained removals or missing mappings remain pending rather than silently dropping labels.
 After a timeout, inspect current state before retrying and report partial failures.
 Independent comparison with current project decisions or implementation belongs to todo-reconcile, beyond this audit's local stale-reference checks.

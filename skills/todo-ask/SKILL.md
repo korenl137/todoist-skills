@@ -9,7 +9,7 @@ description: >
   Without questions use todo-tidy; single edit todo-update; lookup todo-find;
   read-only audit todo-doctor.
 metadata:
-  version: "1.6"
+  version: "1.7"
 ---
 
 # todo-ask
@@ -147,8 +147,9 @@ Follow the same route for every call below.
   skip the question if tools settle it. This note and the step 2 research
   comments are the only writes allowed before an answer, apart from the
   inbox organization plan after it has been shown.
-- The user's own conventions override this flow. If a task or section
-  description says how it is handled, follow it.
+- The user's own conventions override this flow's defaults, but never the
+  answer-before-write rules above. If a task or section description says how
+  it is handled, follow it within those rules.
 - In a scheduled or unattended run there is nobody to answer: read, research
   and report only. Make no task changes, comments and the assumption note
   included; put research findings in the report instead.

@@ -10,7 +10,7 @@ description: >
   request is an audit; completing or deleting belongs to todo-complete.
   Organization belongs to todo-tidy; project freshness comparison belongs to todo-reconcile.
 metadata:
-  version: "1.12"
+  version: "1.13"
 ---
 
 # todo-doctor
@@ -64,8 +64,9 @@ Read the settings file (`$TODOIST_SKILLS_CONFIG` or
 `~/.config/todoist-skills/config.toml`) and, if it names one, the `guide`
 file, fresh on every run; they can change. Where the guide's prose and the
 settings lists disagree, report the disagreement as a finding. Without any
-settings, audit only what needs no rules: checks 4, 7, and 8. Checks 1–3,
-5 and 6 need label, area or grouping settings.
+settings, audit only what needs no rules: checks 4, 7 and 8, and the header
+structure and merge candidate checks under 6. Checks 1–3, 5 and the grouping
+candidate in 6 need label, area or grouping settings.
 
 ## What to check
 
@@ -124,8 +125,6 @@ valid. Check semantic contradictions, redundant classification and stale state
 only when context supports the finding; never enforce one label per role.
 Read relevant descriptions/parents/comments before judging state release.
 A passed date or a missing optional label is not evidence of readiness.
-Disagreements between guide and settings are findings, not a reason to apply
-one scheme to selection and a different one to auditing.
 
 Invalid settings: report the problem and stop rule-based classification;
 do not invent defaults.

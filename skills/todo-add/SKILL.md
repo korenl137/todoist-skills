@@ -7,7 +7,7 @@ description: >
   Todoist", "make a task for this", "remind me to". Existing-task edits belong
   to todo-update.
 metadata:
-  version: "1.8"
+  version: "1.9"
 ---
 
 # todo-add
@@ -30,7 +30,7 @@ meaning, not trigger phrases, and do not require a fixed command format.
 
 | Need | Required | Recommended | Fallback |
 |---|---|---|---|
-| Create tasks; read project, section and label names | One Todoist route: Todoist MCP or the `td` CLI, whichever the user names or `backend` sets | `backend` setting (`mcp` or `td`) to fix the route | Choose project and labels yourself. If the chosen route is unavailable, say so, give its setup, then stop. |
+| Create tasks; read project, section and label names | One Todoist route: Todoist MCP or the `td` CLI, whichever the user names or `backend` sets | `backend` setting (`mcp` or `td`) to fix the route | Without `backend`, choose the route as Todoist connection describes. If the chosen route is unavailable, say so, give its setup, then stop. |
 
 ## Todoist connection
 
@@ -126,7 +126,7 @@ Report unsupported fields; never substitute a scheduled date for an actual remin
 Always keep what the user specified. For the rest:
 
 - Project/section and labels: infer as above.
-- Priority: the user's usual default.
+- Priority: leave the default unless stated or clearly implied.
 - Due date: leave unset unless stated or clearly implied.
 
 Do not ask merely because something was omitted. Ask only when ambiguity
@@ -148,7 +148,7 @@ Read every page needed for the requested scope, including child tasks, comments 
 If a page or source is inaccessible, report partial coverage; do not present a partial count as an exact total or absence as proof.
 Resolve relative dates and reporting periods using the user's stated timezone, otherwise the accessible account/session timezone.
 For consequential ambiguity, ask; report the absolute date or period and timezone when it affects the result.
-Distinguish a task's scheduled date from its deadline and an actual notification.
+Distinguish a task's scheduled date from its deadline.
 
 ## Execution
 

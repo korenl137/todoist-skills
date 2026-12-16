@@ -30,7 +30,7 @@ meaning, not trigger phrases, and do not require a fixed command format.
 
 | Need | Required | Recommended | Fallback |
 |---|---|---|---|
-| Create tasks; read project, section and label names | One Todoist route: Todoist MCP or the `td` CLI, whichever the user names or `backend` sets | `backend` setting (`mcp` or `td`) to fix the route | Choose project and labels yourself. If the chosen route is unavailable, say so, give its setup, then stop. |
+| Create tasks; read project, section and label names | One Todoist route: Todoist MCP or the `td` CLI, whichever the user names or `backend` sets | `backend` setting (`mcp` or `td`) to fix the route | Without `backend`, choose the route as Todoist connection describes. If the chosen route is unavailable, say so, give its setup, then stop. |
 
 ## Todoist connection
 
@@ -126,7 +126,7 @@ Report unsupported fields; never substitute a scheduled date for an actual remin
 Always keep what the user specified. For the rest:
 
 - Project/section and labels: infer as above.
-- Priority: the user's usual default.
+- Priority: leave the default unless stated or clearly implied.
 - Due date: leave unset unless stated or clearly implied.
 
 Do not ask merely because something was omitted. Ask only when ambiguity

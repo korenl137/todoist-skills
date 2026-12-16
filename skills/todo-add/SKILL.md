@@ -7,7 +7,7 @@ description: >
   Todoist", "make a task for this", "remind me to". Existing-task edits belong
   to todo-update.
 metadata:
-  version: "1.8"
+  version: "1.9"
 ---
 
 # todo-add
@@ -148,7 +148,7 @@ Read every page needed for the requested scope, including child tasks, comments 
 If a page or source is inaccessible, report partial coverage; do not present a partial count as an exact total or absence as proof.
 Resolve relative dates and reporting periods using the user's stated timezone, otherwise the accessible account/session timezone.
 For consequential ambiguity, ask; report the absolute date or period and timezone when it affects the result.
-Distinguish a task's scheduled date from its deadline and an actual notification.
+Distinguish a task's scheduled date from its deadline.
 
 ## Execution
 

@@ -1,11 +1,13 @@
 ---
 name: todo-complete
 description: >
-  Marks Todoist tasks done or reopens them, and deletes tasks after
-  confirmation. Triggers include "mark this done", "I finished this",
-  "reopen it", "delete this task". Other field edits belong to todo-update.
+  Marks Todoist tasks done or reopens them, checking the task's completion
+  criteria first, and deletes tasks after confirmation. Triggers include
+  "mark this done", "I finished this", "check the completion criteria and
+  close this task", "reopen it", "delete this task". Other field edits belong
+  to todo-update; closing out a work session belongs to wrap-up.
 metadata:
-  version: "1.9"
+  version: "1.10"
 ---
 
 # todo-complete

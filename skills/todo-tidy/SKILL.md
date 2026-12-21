@@ -6,9 +6,10 @@ description: >
   and asks only about unresolved intent. Use for "tidy my inbox", "tidy up my Todoist", "organize these tasks",
   "classify these tasks", "check section placement", "apply the task template", "fix task formatting".
   Read-only hygiene audits belong to todo-doctor; a specified single-field edit belongs to todo-update.
-  Project freshness comparison belongs to todo-reconcile; a full review with questions belongs to todo-ask.
+  Project freshness comparison belongs to todo-reconcile; a full review, or a cleanup where the user asks to be
+  asked along the way, belongs to todo-ask.
 metadata:
-  version: "1.9"
+  version: "1.10"
 ---
 
 # Todo Tidy

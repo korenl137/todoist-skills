@@ -10,7 +10,7 @@ description: >
   request is an audit; completing or deleting belongs to todo-complete.
   Organization belongs to todo-tidy; project freshness comparison belongs to todo-reconcile.
 metadata:
-  version: "1.13"
+  version: "1.13.0"
 ---
 
 # todo-doctor

@@ -10,7 +10,7 @@ description: >
   "number my tasks and make an execution plan". Read-only and stops at the plan.
   Not for a plain task lookup, tidying or relabeling tasks, or editing them.
 metadata:
-  version: "1.1"
+  version: "1.1.0"
 ---
 
 # todo-plan

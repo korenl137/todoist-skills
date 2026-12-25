@@ -7,7 +7,7 @@ description: >
   Todoist", "make a task for this", "remind me to". Existing-task edits belong
   to todo-update.
 metadata:
-  version: "1.9"
+  version: "1.9.0"
 ---
 
 # todo-add

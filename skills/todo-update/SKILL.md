@@ -9,7 +9,7 @@ description: >
   existing plan".
   Independent project freshness checks belong to todo-reconcile; organization belongs to todo-tidy.
 metadata:
-  version: "1.8"
+  version: "1.8.0"
 ---
 
 # todo-update

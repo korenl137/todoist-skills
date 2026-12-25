@@ -6,7 +6,7 @@ description: >
   include "what's on my list today", "show this week's tasks", "find tasks
   about X", "what did I finish". Hygiene audits belong to todo-doctor.
 metadata:
-  version: "1.9"
+  version: "1.9.0"
 ---
 
 # todo-find

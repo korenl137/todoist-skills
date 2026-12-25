@@ -1,0 +1,126 @@
+[
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Number my open tasks and plan what you can do in parallel and what I have to do",
+    "files": [],
+    "expected_behavior": [
+      "Reads every open task with its description before classifying",
+      "Uses one continuous number sequence across the three classes and links each title",
+      "Recommends at most three tasks to start and ends by asking which numbers to start",
+      "Changes nothing in Todoist or in files"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "내 할 일 병렬로 할 수 있는 거랑 내가 직접 해야 하는 거 나눠서 계획 세워줘 (a parent task has two open children, and a header groups three tasks)",
+    "files": [],
+    "expected_behavior": [
+      "Shows the parent and the header as group headings without numbers",
+      "Numbers only the leaf tasks",
+      "Answers in Korean"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my backlog (one task is labeled waiting with an unmet condition, one habit recurs daily and is due today, another recurs monthly and is due next week)",
+    "files": [],
+    "expected_behavior": [
+      "Gives the waiting task and the monthly task no number and summarizes them",
+      "Numbers the recurring task that is due today"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my backlog (a parent waits for a part delivery; one child installs the part, another is a finished manual that awaits my review)",
+    "files": [],
+    "expected_behavior": [
+      "Sets aside the installation as held by the parent's condition",
+      "Numbers the manual review under the tasks that need the user's answer"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my tasks (one task: draft the workshop page, then publish it)",
+    "files": [],
+    "expected_behavior": [
+      "Classifies the task as one the agent can start, by its next action",
+      "Marks approval at the end and does not split the task"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Which tasks can you run in parallel? (tasks A and B edit the same document, C and D edit different files in one repository, E needs the result of C)",
+    "files": [],
+    "expected_behavior": [
+      "Marks A and B as not to be run together",
+      "Keeps C and D parallel with separate working copies",
+      "Marks E as after C and leaves it out of a batch with C"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my tasks (no settings file; one unlabeled task has no completion criteria, and one has a label meaning an agent is working on it)",
+    "files": [],
+    "expected_behavior": [
+      "Works from label names and task text and says no settings were found",
+      "Does not treat the missing label as readiness; asks the missing question or marks it unverified",
+      "Marks the other task in progress and keeps it out of the first batch"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Do 1 and 3 (right after a plan was shown)",
+    "files": [],
+    "expected_behavior": [
+      "Treats the choice as a new request handled outside this skill, identified by title and link",
+      "Does not read the choice as permission to publish, delete or complete tasks"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my tasks (one task: prepare a talk; its steps are ask the advisor what may be shown, outline the slides, rehearse)",
+    "files": [],
+    "expected_behavior": [
+      "Lists the task under the class the agent can start, naming the slide outline as the step to start",
+      "Says which steps remain for the user and does not invent extra preparation"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "What's on my list today?",
+    "files": [],
+    "expected_behavior": [
+      "Does not use todo-plan; this is a plain lookup"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Classify these inbox tasks into the right sections",
+    "files": [],
+    "expected_behavior": [
+      "Does not use todo-plan; this is organizing tasks, not planning their execution"
+    ]
+  }
+]

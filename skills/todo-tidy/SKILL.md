@@ -9,7 +9,7 @@ description: >
   Project freshness comparison belongs to todo-reconcile; a full review, or a cleanup where the user asks to be
   asked along the way, belongs to todo-ask.
 metadata:
-  version: "1.10"
+  version: "1.10.0"
 ---
 
 # Todo Tidy

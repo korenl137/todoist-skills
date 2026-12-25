@@ -9,7 +9,7 @@ description: >
   to todo-update; template formatting and organization belong to todo-tidy;
   label and naming audits belong to todo-doctor.
 metadata:
-  version: "1.2"
+  version: "1.2.0"
 ---
 
 # Todo Reconcile

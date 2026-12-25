@@ -7,7 +7,7 @@ description: >
   close this task", "reopen it", "delete this task". Other field edits belong
   to todo-update; closing out a work session belongs to wrap-up.
 metadata:
-  version: "1.10"
+  version: "1.10.0"
 ---
 
 # todo-complete

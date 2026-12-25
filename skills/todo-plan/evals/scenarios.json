@@ -63,6 +63,17 @@
     "skills": [
       "todo-plan"
     ],
+    "query": "Plan my tasks (one task says a venue must be chosen; a later comment records the chosen venue)",
+    "files": [],
+    "expected_behavior": [
+      "Reads the comments of every numbered task before finalizing the classes",
+      "Does not ask for the venue again and reclassifies the task by its next action"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
     "query": "Plan my tasks (one task: draft the workshop page, then publish it)",
     "files": [],
     "expected_behavior": [

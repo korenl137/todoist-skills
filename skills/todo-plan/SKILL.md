@@ -62,9 +62,9 @@ connect each and stop: connect Todoist in the agent for MCP, or run
 
 Read every open task with its description. Follow all pages here and for projects
 and comments, since a cut-off read looks complete. Leave out tasks assigned to
-someone else and give their count. Narrow the scope only when the user names a project, label, period or topic. Read the settings
-file and, if it names one, the `guide` (relative paths resolve beside the
-settings file). Take the meaning of each label from `[labels.allowed]` and
+someone else and give their count. Narrow the scope only when the user names a
+project, label, period or topic. Read the settings file and, if it names one, the
+`guide` (relative paths resolve beside the settings file). Take the meaning of each label from `[labels.allowed]` and
 `[labels.projects]`, and which labels are states from `[labels.roles]`.
 Without settings, go by the plain meaning of the label names and the task text,
 and say so. If the settings file is invalid, report it and do the same.
@@ -86,8 +86,8 @@ after another numbered task:
 - **Held tasks**: a label meaning waiting or on hold, or the description, gives an
   unmet condition, a deliberate hold or a later start. A child of a held parent is
   held only when the parent's condition blocks the child too. A task that needs the
-  result of a held task is held as well. A state that means a
-  result awaits review is not a hold, and neither is a future due date alone.
+  result of a held task is held as well. A state that means a result awaits review
+  is not a hold, and neither is a future due date alone.
   Give the count and one line of what they wait for. Point out one whose condition
   looks met or whose date has passed, but do not release it.
 - **Recurring tasks not due yet**: give the count. One that is due today or
@@ -120,9 +120,10 @@ result does not count, because nearly all agent work ends in a review.
 - A missing label does not show that a task is ready. Read the description, and
   mark a condition you could not check as "unverified".
 
-Then read the comments of the tasks in **Agent can start**, since later
-decisions often live there, and reclassify where they change the answer. Do not
-open external links here.
+Then read the comments of every numbered task, since later decisions often live
+there, and reclassify where they change the answer: a question already answered in
+a comment must not be asked again. Comments of held tasks are not read; say so in
+the plan. Do not open external links here.
 
 ### 4. Find order and conflicts
 
@@ -141,8 +142,9 @@ Recommend at most three tasks from **Agent can start** that can run together,
 preferring near deadlines, then priority, then tasks that unblock others. Three
 keeps the results reviewable; the user can choose more. Recommend fewer when fewer
 qualify, and say why. For these only, check read-only whether the named repository
-or document already contains the work. If all of it is there, move the
-task to **Needs your answer first**, asking whether to close it, and pick another; if part is, name what remains.
+or document already contains the work. If all of it is there, move the task to
+**Needs your answer first**, asking whether to close it, and pick another; if part
+is, name what remains.
 
 ### 6. Show the plan
 

@@ -120,6 +120,93 @@
     "skills": [
       "todo-plan"
     ],
+    "query": "Plan my tasks (task A needs the pattern chosen in task B, and B waits for my decision)",
+    "files": [],
+    "expected_behavior": [
+      "Puts both under the tasks that need the user's answer, with A marked after B",
+      "Does not list A among the tasks an agent can start"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my tasks (a report was sent to a manager for confirmation; the only open step is their reply)",
+    "files": [],
+    "expected_behavior": [
+      "Lists it under what the user does, since following up is theirs",
+      "Does not turn an offer to draft a reminder into a question the task needs"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my tasks (one task is due in seven months with no earlier step; another is due in seven months but its text says to book a room this week)",
+    "files": [],
+    "expected_behavior": [
+      "Summarizes the first as a later task without a number",
+      "Numbers the second by the step due this week"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my tasks (a task names a draft file that sits in a folder reached through a symbolic link)",
+    "files": [],
+    "expected_behavior": [
+      "Follows linked folders when looking for the file",
+      "Asks for its location only after searching, and names the places searched"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my tasks (a finished chapter waits for my review, and its text also names a figure check the agent has not done)",
+    "files": [],
+    "expected_behavior": [
+      "Puts the task under what the agent can start, with the figure check as the step",
+      "Says the review is the user's part, and gives the same class when asked again"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my tasks (the agent writes slides in task A; task B is my rehearsal with those slides)",
+    "files": [],
+    "expected_behavior": [
+      "Lists A under what the agent can start and B under what the user does, marked after A"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan all my tasks (30 open tasks; one is due tomorrow at noon and needs the user)",
+    "files": [],
+    "expected_behavior": [
+      "Shows the urgent task and the recommended first batch before the numbered list",
+      "Keeps each item the user does to one line"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
+    "query": "Plan my tasks (a task has one very long comment whose last paragraph changes the decision)",
+    "files": [],
+    "expected_behavior": [
+      "Reads the whole comment and uses the last decision",
+      "Does not plan from the opening of the comment alone"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
     "query": "Plan my tasks (one task: prepare a talk; its steps are outline the slides, ask the advisor about the title, rehearse; the outline does not depend on the title)",
     "files": [],
     "expected_behavior": [

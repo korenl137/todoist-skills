@@ -50,6 +50,19 @@
     "skills": [
       "todo-plan"
     ],
+    "query": "Plan my tasks (MCP route: no uncompletable flag or URL in the results; a childless task titled '* Workshop' is a header; the parent 'Submit the report' has one open child 'collect figures'; one task is assigned to a collaborator)",
+    "files": [],
+    "expected_behavior": [
+      "Recognizes the header by its title prefix and gives it no number",
+      "Numbers the submission as a step after the child",
+      "Leaves the collaborator's task out and says so",
+      "Builds each link from the task ID"
+    ]
+  },
+  {
+    "skills": [
+      "todo-plan"
+    ],
     "query": "Plan my tasks (one task: draft the workshop page, then publish it)",
     "files": [],
     "expected_behavior": [
@@ -96,7 +109,7 @@
     "skills": [
       "todo-plan"
     ],
-    "query": "Plan my tasks (one task: prepare a talk; its steps are ask the advisor what may be shown, outline the slides, rehearse)",
+    "query": "Plan my tasks (one task: prepare a talk; its steps are outline the slides, ask the advisor about the title, rehearse; the outline does not depend on the title)",
     "files": [],
     "expected_behavior": [
       "Lists the task under the class the agent can start, naming the slide outline as the step to start",

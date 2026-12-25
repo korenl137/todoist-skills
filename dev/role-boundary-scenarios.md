@@ -7,6 +7,8 @@ Use per-skill evals for standalone cases; a missing neighboring skill must not r
 |---|---|
 | “태스크 전체 점검해줘, 물어보면서 정리하자” | todo-ask; read first, research into comments, at most 4 questions per round, apply only answered changes. |
 | “오늘 작업 보여줘” | todo-find; paginated lookup, no writes. |
+| “태스크에 번호 매기고 병렬로 할 것, 내가 할 것 나눠서 계획 세워줘” | todo-plan; numbered classes and a first batch, no writes and no task started. |
+| “이 작업들 섹션별로 분류해줘” | todo-tidy; placement, not an execution plan. |
 | “전체 작업의 섹션 위치가 적합한지 확인만 해줘” | todo-tidy; compare outcome, hierarchy and existing section use; findings only, no formatting or label changes. |
 | “확인된 섹션 위치 수정해줘” | todo-tidy; apply clear scoped moves, preserve children and unrelated fields, verify stored placement. |
 | “라벨 규칙 점검해줘” | todo-doctor; findings only. |

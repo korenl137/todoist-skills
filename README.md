@@ -1,7 +1,7 @@
 # todoist-skills
 
 Agent skills for managing Todoist from a conversation: add, edit, find,
-complete, audit, tidy, and reconcile tasks. Each skill is a self-contained folder under
+complete, audit, tidy, reconcile, and plan tasks. Each skill is a self-contained folder under
 `skills/`; install all of them or only the ones you want.
 
 | Skill | Does | Changes tasks |
@@ -14,6 +14,7 @@ complete, audit, tidy, and reconcile tasks. Each skill is a self-contained folde
 | `todo-doctor` | Audits tasks against your label and naming rules and finds dormant tasks | no |
 | `todo-ask` | Reviews all tasks, researches linked material into comments, asks short multiple-choice questions, applies only answered changes | yes, as answered |
 | `todo-reconcile` | Compares task plans with current project evidence; proposes relevant updates | only when requested |
+| `todo-plan` | Numbers the open tasks and plans what an agent can start, what needs your answer, and what you do yourself | no |
 
 ## Choose the skill
 
@@ -23,6 +24,7 @@ Use `todo-update` for specified edits or confirmed session changes, and `todo-re
 Reconciliation is read-only unless updates are requested; it preserves formatting unless template application is also requested.
 A request to fix audit findings is an edit/organization request, not an audit write or another blanket approval gate.
 Use `todo-ask` for a full review with questions, researching linked material first; it follows the sibling skills for edits and completion.
+Use `todo-plan` to decide how to work through open tasks; it stops at the plan and leaves starting the chosen tasks to a separate request.
 Use `todo-add` for new tasks and `todo-complete` for completion, reopening or confirmed deletion.
 Each skill works alone; references to another skill identify a responsibility, not a required sibling installation.
 Reconciliation also needs access to relevant project sources; missing sources limit the result rather than imply no changes.

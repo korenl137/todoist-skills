@@ -10,7 +10,7 @@ description: >
   "number my tasks and make an execution plan". Read-only and stops at the plan.
   Not for a plain task lookup, tidying or relabeling tasks, or editing them.
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # todo-plan
@@ -47,7 +47,7 @@ preferred. When `backend` is set, do not switch routes silently. When it is
 unset or holds any other value and only one route is available, use that one; when both are, ask once and
 apply the answer to this request only. If neither is available, say how to
 connect each and stop: connect Todoist in the agent for MCP, or run
-`npm install -g @doist/todoist-cli` (Node 24+) and `td auth login` for `td`.
+`npm install -g @todoist/cli` (Node 24+) and `td auth login` for `td`.
 
 | Step | Todoist MCP | `td` |
 |---|---|---|

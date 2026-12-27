@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
-TD_NPX_PACKAGE = "@doist/todoist-cli@5.5.2"
+TD_NPX_PACKAGE = "@todoist/cli@8.1.1"
 GROUPS = {"task", "project", "section", "label", "completed", "comment", "auth"}
 
 

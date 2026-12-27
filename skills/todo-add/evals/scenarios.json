@@ -75,7 +75,7 @@
     ],
     "expected_behavior": [
       "Stops without pretending the task was created",
-      "Tells the user the two ways to connect: a Todoist MCP server, or installing td (npm install -g @doist/todoist-cli, then td auth login)"
+      "Tells the user the two ways to connect: a Todoist MCP server, or installing td (npm install -g @todoist/cli, then td auth login)"
     ]
   },
   {

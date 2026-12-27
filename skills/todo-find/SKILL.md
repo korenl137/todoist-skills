@@ -6,7 +6,7 @@ description: >
   include "what's on my list today", "show this week's tasks", "find tasks
   about X", "what did I finish". Hygiene audits belong to todo-doctor.
 metadata:
-  version: "1.9.0"
+  version: "1.9.1"
 ---
 
 # todo-find
@@ -42,7 +42,7 @@ request only and write nothing to any file. Then add one line: to stop this
 question, put `backend = "mcp"` or `backend = "td"` in your settings file. If
 neither route is available, say how to connect each one and stop. To connect
 Todoist MCP, connect Todoist in your agent. To set up `td`, run `npm install
--g @doist/todoist-cli` (Node 24+) and `td auth login`.
+-g @todoist/cli` (Node 24+) and `td auth login`.
 
 | Question | Todoist MCP | `td` |
 |---|---|---|

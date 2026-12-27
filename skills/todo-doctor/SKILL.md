@@ -10,7 +10,7 @@ description: >
   request is an audit; completing or deleting belongs to todo-complete.
   Organization belongs to todo-tidy; project freshness comparison belongs to todo-reconcile.
 metadata:
-  version: "1.13.0"
+  version: "1.13.1"
 ---
 
 # todo-doctor
@@ -47,7 +47,7 @@ request only and write nothing to any file. Then add one line: to stop this
 question, put `backend = "mcp"` or `backend = "td"` in your settings file. If
 neither route is available, say how to connect each one and stop. To connect
 Todoist MCP, connect Todoist in your agent. To set up `td`, run `npm install
--g @doist/todoist-cli` (Node 24+) and `td auth login`.
+-g @todoist/cli` (Node 24+) and `td auth login`.
 
 | Step | Todoist MCP | `td` |
 |---|---|---|

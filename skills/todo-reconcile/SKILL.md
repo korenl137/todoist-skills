@@ -9,7 +9,7 @@ description: >
   to todo-update; template formatting and organization belong to todo-tidy;
   label and naming audits belong to todo-doctor.
 metadata:
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Todo Reconcile
@@ -40,7 +40,7 @@ once, in the user's language (for example, "Which route should I use: 1) the Tod
 Then add one line: to stop this question, put `backend = "mcp"` or `backend =
 "td"` in your settings file. If neither route is available, say how to connect
 each one and stop. To connect Todoist MCP, connect Todoist in your agent. To
-set up `td`, run `npm install -g @doist/todoist-cli` (Node 24+) and `td auth
+set up `td`, run `npm install -g @todoist/cli` (Node 24+) and `td auth
 login`.
 
 Read $TODOIST_SKILLS_CONFIG or ~/.config/todoist-skills/config.toml when present.

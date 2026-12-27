@@ -7,7 +7,7 @@ description: >
   Todoist", "make a task for this", "remind me to". Existing-task edits belong
   to todo-update.
 metadata:
-  version: "1.9.0"
+  version: "1.9.1"
 ---
 
 # todo-add
@@ -44,7 +44,7 @@ once, in the user's language (for example, "Which route should I use: 1) the Tod
 Then add one line: to stop this question, put `backend = "mcp"` or `backend =
 "td"` in your settings file. If neither route is available, say how to connect
 each one and stop. To connect Todoist MCP, connect Todoist in your agent. To
-set up `td`, run `npm install -g @doist/todoist-cli` (Node 24+) and `td auth
+set up `td`, run `npm install -g @todoist/cli` (Node 24+) and `td auth
 login`.
 
 | Step | Todoist MCP | `td` |

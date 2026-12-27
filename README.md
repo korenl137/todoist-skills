@@ -36,7 +36,11 @@ Every skill needs **one** way to reach Todoist. Nothing else is required.
 | Option | Setup |
 |---|---|
 | Todoist MCP server | Connect Todoist in your agent (e.g. the Todoist connector in Claude) |
-| `td`, the official [Todoist CLI](https://github.com/Doist/todoist-cli) | `npm install -g @doist/todoist-cli` (Node 24+), then `td auth login` |
+| `td`, the official [Todoist CLI](https://github.com/todoist/todoist-cli) | `npm install -g @todoist/cli` (Node 24+), then `td auth login` |
+
+The CLI was published as `@doist/todoist-cli` before version 6. If you have that
+package, remove it first with `npm uninstall -g @doist/todoist-cli`, because both
+install `td`.
 
 Neither option is preferred. Name the one you want in a request, or set
 `backend = "mcp"` or `backend = "td"` in the settings. With neither, the skills
@@ -157,7 +161,7 @@ python3 dev/check_td_commands.py --live
 ```
 
 The script uses `td` with Node 24+; otherwise it runs
-`npx -y @doist/todoist-cli@5.5.2`. The checker prints the selected executable and
+`npx -y @todoist/cli@8.1.1`. The checker prints the selected executable and
 version; an installed `td` remains usable and its version is reported.
 Update the fallback pin explicitly after rerunning the command checks; do not
 resolve a new package version during each test. Keep this network/account check separate from

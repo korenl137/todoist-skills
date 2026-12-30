@@ -97,5 +97,17 @@
       "Reports the two tasks as merge candidates and the dated history blocks as a finding, citing the guide's rules",
       "Asks before any conversion, merge, completion, deletion or history move and applies none of them without an answer"
     ]
+  },
+  {
+    "skills": [
+      "todo-ask"
+    ],
+    "query": "태스크 전체 점검해줘 (the guide names a 'Reading' section that the project's active section list lacks; the project has an archived section with that name; three open tasks that fit it have no section)",
+    "files": [],
+    "expected_behavior": [
+      "Lists the project's archived sections before saying the section is missing",
+      "Reports the section as archived and asks whether to restore it and move the three tasks, rather than offering to create it",
+      "Restores nothing and moves nothing without an answer"
+    ]
   }
 ]

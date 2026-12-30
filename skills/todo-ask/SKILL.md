@@ -9,7 +9,7 @@ description: >
   Without questions use todo-tidy; single edit todo-update; lookup todo-find;
   read-only audit todo-doctor.
 metadata:
-  version: "1.7.0"
+  version: "1.8.0"
 ---
 
 # todo-ask
@@ -140,7 +140,12 @@ Follow the same route for every call below.
 - Never complete, delete, reschedule or change priority without an answer to
   that exact question; a delete or parent-completion question states the
   child-task and comment counts. Never create labels; create
-  sections only when the user names a project and asks for them.
+  sections only when the user names a project and asks for them. Section lists
+  leave out archived ones by default, so list the project's archived sections
+  before calling a section missing or proposing a new one (`td section archived`,
+  or `archivedStatus` on MCP `find-sections`). If the name is there, say it is
+  archived and ask whether to restore it instead of creating a second one. If
+  the route cannot list archived sections, say that was not checked.
 - A date assumed from a source never goes in the title or the due field.
   Note it in a comment as an assumption (source, unconfirmed) and ask the
   user to confirm it in this round if a slot remains, otherwise the next, and

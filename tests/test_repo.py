@@ -36,6 +36,29 @@ class Config(unittest.TestCase):
         self.assertIn("write", cfg["labels"]["allowed"])
 
 
+class PlanCollector(unittest.TestCase):
+    def reason(self, **task):
+        sys.path.insert(0, str(SKILLS / "todo-plan" / "scripts"))
+        import collect
+        base = {"id": "1", "content": "Task", "labels": [], "due": None, "deadline": None}
+        return collect.aside({**base, **task}, {"9"}, "* ", "2026-12-31")
+
+    def test_only_settled_tasks_are_set_aside(self):
+        due = lambda d, rec=False: {"date": d, "isRecurring": rec}
+        self.assertEqual(self.reason(), "")
+        self.assertEqual(self.reason(labels=["on-hold"]), "HELD")
+        self.assertEqual(self.reason(content="* Group"), "HEADING")
+        self.assertEqual(self.reason(due=due("2027-01-04", True)), "RECURRING LATER")
+        self.assertEqual(self.reason(due=due("2026-12-31T21:00:00", True)), "")
+        self.assertEqual(self.reason(due=due("2027-01-30")), "")
+        self.assertEqual(self.reason(due=due("2027-01-31")), "AFTER 30 DAYS")
+
+    def test_a_near_date_brings_a_task_back(self):
+        near = {"date": "2027-01-03"}
+        self.assertEqual(self.reason(labels=["waiting"], deadline=near), "")
+        self.assertEqual(self.reason(due={"date": "2027-06-01"}, deadline=near), "")
+
+
 class Routes(unittest.TestCase):
     def test_no_todoist_route_is_preferred(self):
         # Neither MCP nor td may be the default: the user names one, or settings do, or the skill asks.
